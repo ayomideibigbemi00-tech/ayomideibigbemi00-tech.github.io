@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayomide Caleb Ibigbemi — AI/ML &amp; Systems Builder</title>
+  <meta
+    name="description"
+    content="Portfolio of Ayomide Caleb Ibigbemi — AI/ML & Systems Builder specializing in Local-First Edge AI, Privacy-Preserving ML (Federated Learning), and Autonomous Agent Systems."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Ayomide Caleb Ibigbemi Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ayomide<span class="muted">.dev</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#highlights">Engineering</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <a class="btn btn-sm btn-primary" href="#contact">Hire / Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Open to AI/ML Internships &amp; Freelance Engineering
+        </div>
+        <h1>
+          Ayomide Caleb Ibigbemi
+        </h1>
+        <p class="hero-lead">
+          <strong>AI/ML &amp; Systems Builder</strong> focused on
+          <span class="accent">Local-First Edge AI</span>,
+          <span class="accent">Privacy-Preserving ML (Federated Learning)</span>,
+          and <span class="accent">Autonomous Agent Systems</span>.
+        </p>
+        <p class="hero-sub">
+          I design and ship end-to-end ML software that works reliably under real hardware and
+          privacy constraints—from 4&nbsp;GB VRAM local LLM &amp; voice agents to cross-silo
+          federated learning and hand-coded neural networks.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">Explore Projects</a>
+          <a class="btn btn-ghost" href="https://github.com/ayomideibigbemi00-tech" target="_blank" rel="noopener noreferrer">
+            GitHub Profile ↗
+          </a>
+          <a class="btn btn-ghost" href="mailto:ayomideibigbemi00@gmail.com">
+            Email Me
+          </a>
+        </div>
+
+        <div class="metrics-bar" aria-label="Key portfolio metrics">
+          <div class="metric">
+            <span class="metric-value">3</span>
+            <span class="metric-label">End-to-End AI Systems</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">1,000+</span>
+            <span class="metric-label">Automated Tests Passing</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">4 GB VRAM</span>
+            <span class="metric-label">Edge-First Local AI</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">Zero Cloud</span>
+            <span class="metric-label">Privacy-by-Design Focus</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Featured Work</p>
+            <h2>Shipped Systems &amp; Research Projects</h2>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" type="button" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="edge" type="button" role="tab" aria-selected="false">Edge AI &amp; Agents</button>
+            <button class="filter-btn" data-filter="fl" type="button" role="tab" aria-selected="false">Federated Learning</button>
+            <button class="filter-btn" data-filter="ml" type="button" role="tab" aria-selected="false">ML From Scratch</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <!-- Tinsel Connect -->
+          <article class="project-card" data-category="edge">
+            <div class="project-top">
+              <span class="badge badge-blue">Edge AI &amp; Local Agents</span>
+              <span class="mono-tag">208 tests passing</span>
+            </div>
+            <h3>Tinsel Connect</h3>
+            <p class="project-summary">
+              A local-first personal AI assistant linking an iPhone PWA to a Windows desktop agent
+              with zero paid cloud AI dependencies.
+            </p>
+            <ul class="project-points">
+              <li><strong>Edge Co-Scheduling:</strong> Local <code>gemma4:e4b</code> on a 4&nbsp;GB RTX A2000 GPU (Ollama) alongside CPU <code>faster-whisper</code> STT, optional wake word, and hybrid rules/LLM routing.</li>
+              <li><strong>Structural Prompt-Injection Defense:</strong> Turn-level taint tracking + tiered human-in-the-loop approvals (<code>safe</code> / <code>confirm</code> / <code>always_confirm</code>).</li>
+              <li><strong>Zero-Knowledge Networking:</strong> AES-256-GCM E2EE relay on Cloudflare Workers (<code>#k=</code> key fragment), Tailscale Serve HTTPS, VAPID Web Push, and standalone <code>.exe</code> packaging.</li>
+            </ul>
+            <div class="tech-row">
+              <span>Python</span><span>FastAPI</span><span>Ollama</span><span>faster-whisper</span>
+              <span>WebSockets</span><span>Cloudflare Workers</span><span>AES-256-GCM</span><span>PWA</span>
+            </div>
+            <div class="project-links">
+              <a class="link-btn" href="https://github.com/ayomideibigbemi00-tech/tinsel-connect" target="_blank" rel="noopener noreferrer">
+                View Repository ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- TinselFL-Edu -->
+          <article class="project-card" data-category="fl">
+            <div class="project-top">
+              <span class="badge badge-emerald">Privacy-Preserving ML</span>
+              <span class="mono-tag">807 Pytest · 57 Vitest</span>
+            </div>
+            <h3>TinselFL-Edu</h3>
+            <p class="project-summary">
+              A multi-tenant adaptive learning platform combining cross-silo Federated Learning with
+              school-isolated SQLite databases and prerequisite-aware mastery estimation.
+            </p>
+            <ul class="project-points">
+              <li><strong>Cross-Silo Federated Learning (<code>tinsel_fl</code>):</strong> Second-order federated Rasch/IRT question-difficulty calibration exchanging only per-question gradients, curvature, and counts—raw student answers never leave a school.</li>
+              <li><strong>Adaptive Learning Engine (<code>tinsel_edu</code>):</strong> Bayesian-style mastery estimation, prerequisite-DAG recommendations, and adaptive question picking across NERDC JSS1–SS3 math.</li>
+              <li><strong>Full-Stack Production Architecture:</strong> FastAPI + Clerk RS256 JWT auth + React/TypeScript SPA + encrypted backups + CI across Python 3.12 &amp; 3.14.</li>
+            </ul>
+            <div class="tech-row">
+              <span>Python</span><span>Federated Learning</span><span>IRT / Rasch</span><span>FastAPI</span>
+              <span>React</span><span>TypeScript</span><span>SQLite</span><span>Docker</span>
+            </div>
+            <div class="project-links">
+              <a class="link-btn" href="https://github.com/ayomideibigbemi00-tech/TinselFL" target="_blank" rel="noopener noreferrer">
+                View Repository ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- RunGuard AI -->
+          <article class="project-card" data-category="ml">
+            <div class="project-top">
+              <span class="badge badge-violet">ML From Scratch</span>
+              <span class="mono-tag">37 tests passing</span>
+            </div>
+            <h3>RunGuard AI</h3>
+            <p class="project-summary">
+              A full-stack time-series forecasting and backtesting web application built around a
+              neural network implemented completely from scratch in pure NumPy.
+            </p>
+            <ul class="project-points">
+              <li><strong>Pure-NumPy Neural Network:</strong> 2-hidden-layer ReLU MLP with He initialization, manual forward/backpropagation, global gradient-norm clipping, L2 weight decay, mini-batch Adam, and early stopping.</li>
+              <li><strong>Leakage-Free Time-Series Evaluation:</strong> Chronological train/val/test splits with horizon-sized purge gaps, train-only scalers, and validation-only model-vs-baseline selection.</li>
+              <li><strong>Resilient Backend:</strong> Safe <code>.npz</code> model caching, persistent 429 retry queue, SQLite outcome resolution, and signed HTTP-only sessions.</li>
+            </ul>
+            <div class="tech-row">
+              <span>Python</span><span>NumPy</span><span>Backprop &amp; Adam</span><span>Time-Series</span>
+              <span>FastAPI</span><span>SQLite</span><span>Docker</span>
+            </div>
+            <div class="project-links">
+              <a class="link-btn" href="https://github.com/ayomideibigbemi00-tech/runguard-ai" target="_blank" rel="noopener noreferrer">
+                View Repository ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">How I Build</p>
+            <h2>Core Engineering Principles</h2>
+          </div>
+        </div>
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <h3>Hardware-Constrained Edge AI</h3>
+            <p>Benchmarking and co-scheduling local LLMs, Whisper STT, and ONNX models cleanly inside 4&nbsp;GB VRAM without cloud lock-in.</p>
+          </div>
+          <div class="highlight-card">
+            <h3>Privacy by Architecture</h3>
+            <p>Per-institution database isolation, cross-silo federated updates, and zero-knowledge AES-256-GCM relay encryption.</p>
+          </div>
+          <div class="highlight-card">
+            <h3>Structural Agent Safety</h3>
+            <p>Never trusting an LLM to "behave"—enforcing taint tracking, schema coercion, sandboxing, and human approvals in code.</p>
+          </div>
+          <div class="highlight-card">
+            <h3>Tested, Shippable Systems</h3>
+            <p>Clean service/repository boundaries, 1,000+ automated unit/E2E tests, strict linting, and reproducible Docker/CLI packaging.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2>Technical Stack</h2>
+          </div>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>AI &amp; Machine Learning</h3>
+            <div class="tech-row">
+              <span>Python</span><span>PyTorch</span><span>NumPy</span><span>ONNX Runtime</span>
+              <span>Ollama</span><span>faster-whisper</span><span>Federated Learning</span>
+              <span>IRT / Rasch</span><span>Time-Series Backtesting</span><span>Tool-Calling Agents</span>
+            </div>
+          </div>
+          <div class="stack-card">
+            <h3>Backend &amp; Distributed Systems</h3>
+            <div class="tech-row">
+              <span>FastAPI</span><span>SQLite (WAL / FTS5)</span><span>WebSockets</span>
+              <span>Cloudflare Workers</span><span>Docker</span><span>Tailscale</span>
+              <span>JWT / OAuth PKCE</span><span>AES-256-GCM</span><span>Windows Automation</span>
+            </div>
+          </div>
+          <div class="stack-card">
+            <h3>Frontend &amp; Quality</h3>
+            <div class="tech-row">
+              <span>React</span><span>TypeScript</span><span>Vite</span><span>HTML / CSS / JS</span>
+              <span>PWAs &amp; Web Push</span><span>Pytest</span><span>Vitest</span><span>Ruff</span><span>GitHub Actions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <p class="eyebrow">Let's Work Together</p>
+        <h2>Open to Internships &amp; Freelance Projects</h2>
+        <p class="contact-copy">
+          Looking for an <strong>AI/ML Engineering or Backend Intern</strong>, or need a reliable
+          <strong>local AI agent, FastAPI backend, automation pipeline, or forecasting tool</strong>?
+          Reach out directly—I reply fast.
+        </p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:ayomideibigbemi00@gmail.com">
+            ayomideibigbemi00@gmail.com
+          </a>
+          <button id="copyEmailBtn" class="btn btn-ghost" type="button" data-email="ayomideibigbemi00@gmail.com">
+            Copy Email
+          </button>
+          <a class="btn btn-ghost" href="https://github.com/ayomideibigbemi00-tech" target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Ayomide Caleb Ibigbemi</span>
+      <span>Built with clean HTML, CSS &amp; JS · Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
