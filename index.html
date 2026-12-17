@@ -74,20 +74,20 @@
 
         <div class="metrics-bar" aria-label="Key portfolio metrics">
           <div class="metric">
-            <span class="metric-value">3</span>
-            <span class="metric-label">End-to-End AI Systems</span>
+            <span class="metric-value">100%</span>
+            <span class="metric-label">Hybrid Agent Tool &amp; Chain Eval</span>
           </div>
           <div class="metric">
-            <span class="metric-value">1,000+</span>
+            <span class="metric-value">1,100+</span>
             <span class="metric-label">Automated Tests Passing</span>
           </div>
           <div class="metric">
-            <span class="metric-value">4 GB VRAM</span>
-            <span class="metric-label">Edge-First Local AI</span>
+            <span class="metric-value">2.6 GB VRAM</span>
+            <span class="metric-label">Local Multimodal LLM + Voice</span>
           </div>
           <div class="metric">
-            <span class="metric-value">Zero Cloud</span>
-            <span class="metric-label">Privacy-by-Design Focus</span>
+            <span class="metric-value">6/6 Blocked</span>
+            <span class="metric-label">Prompt-Injection Taint Defense</span>
           </div>
         </div>
       </div>
@@ -113,21 +113,21 @@
           <article class="project-card" data-category="edge">
             <div class="project-top">
               <span class="badge badge-blue">Edge AI &amp; Local Agents</span>
-              <span class="mono-tag">208 tests passing</span>
+              <span class="mono-tag">214 tests · 36-case eval harness</span>
             </div>
             <h3>Tinsel Connect</h3>
             <p class="project-summary">
               A local-first personal AI assistant linking an iPhone PWA to a Windows desktop agent
-              with zero paid cloud AI dependencies.
+              with zero paid cloud AI dependencies—evaluated live on an RTX A2000 (4&nbsp;GB VRAM).
             </p>
             <ul class="project-points">
-              <li><strong>Edge Co-Scheduling:</strong> Local <code>gemma4:e4b</code> on a 4&nbsp;GB RTX A2000 GPU (Ollama) alongside CPU <code>faster-whisper</code> STT, optional wake word, and hybrid rules/LLM routing.</li>
-              <li><strong>Structural Prompt-Injection Defense:</strong> Turn-level taint tracking + tiered human-in-the-loop approvals (<code>safe</code> / <code>confirm</code> / <code>always_confirm</code>).</li>
-              <li><strong>Zero-Knowledge Networking:</strong> AES-256-GCM E2EE relay on Cloudflare Workers (<code>#k=</code> key fragment), Tailscale Serve HTTPS, VAPID Web Push, and standalone <code>.exe</code> packaging.</li>
+              <li><strong>Hybrid Edge Routing &amp; Benchmarks:</strong> Co-schedules <code>gemma4:e4b</code> (2,647&nbsp;MiB VRAM) with CPU <code>faster-whisper</code> STT; hybrid rules + LLM router achieves <strong>100% (20/20) tool accuracy</strong>, <strong>100% (6/6) multi-step chaining</strong>, and <strong>0.1&nbsp;ms p50</strong> fast-path latency.</li>
+              <li><strong>Hybrid Semantic RAG &amp; Visual Security:</strong> SQLite FTS5 + <code>nomic-embed-text</code> cosine Reciprocal Rank Fusion (<strong>100% vs. 50% recall</strong>) plus structural turn-level taint tracking blocking <strong>6/6 (100%)</strong> web, file, clipboard, shell, and visual screenshot prompt injections.</li>
+              <li><strong>Zero-Knowledge Networking &amp; Packaging:</strong> AES-256-GCM E2EE Cloudflare Workers Durable Objects relay (<code>#k=</code> key fragment), Tailscale Serve HTTPS, VAPID Web Push, and slim 33.6&nbsp;MB standalone <code>.exe</code>.</li>
             </ul>
             <div class="tech-row">
               <span>Python</span><span>FastAPI</span><span>Ollama</span><span>faster-whisper</span>
-              <span>WebSockets</span><span>Cloudflare Workers</span><span>AES-256-GCM</span><span>PWA</span>
+              <span>Hybrid RAG (RRF)</span><span>Multimodal Vision</span><span>Cloudflare Workers</span><span>AES-256-GCM</span>
             </div>
             <div class="project-links">
               <a class="link-btn" href="https://github.com/ayomideibigbemi00-tech/tinsel-connect" target="_blank" rel="noopener noreferrer">
@@ -148,7 +148,7 @@
               school-isolated SQLite databases and prerequisite-aware mastery estimation.
             </p>
             <ul class="project-points">
-              <li><strong>Cross-Silo Federated Learning (<code>tinsel_fl</code>):</strong> Second-order federated Rasch/IRT question-difficulty calibration exchanging only per-question gradients, curvature, and counts—raw student answers never leave a school.</li>
+              <li><strong>Cross-Silo Federated Learning (<code>tinsel_fl</code>):</strong> Second-order federated Rasch/IRT question-difficulty calibration exchanging only per-question gradients, curvature, and counts—halving difficulty error for small schools without moving raw student answers.</li>
               <li><strong>Adaptive Learning Engine (<code>tinsel_edu</code>):</strong> Bayesian-style mastery estimation, prerequisite-DAG recommendations, and adaptive question picking across NERDC JSS1–SS3 math.</li>
               <li><strong>Full-Stack Production Architecture:</strong> FastAPI + Clerk RS256 JWT auth + React/TypeScript SPA + encrypted backups + CI across Python 3.12 &amp; 3.14.</li>
             </ul>
@@ -204,7 +204,7 @@
         <div class="highlights-grid">
           <div class="highlight-card">
             <h3>Hardware-Constrained Edge AI</h3>
-            <p>Benchmarking and co-scheduling local LLMs, Whisper STT, and ONNX models cleanly inside 4&nbsp;GB VRAM without cloud lock-in.</p>
+            <p>Benchmarking and co-scheduling local multimodal LLMs, Whisper STT, and ONNX models cleanly inside 4&nbsp;GB VRAM without cloud lock-in.</p>
           </div>
           <div class="highlight-card">
             <h3>Privacy by Architecture</h3>
@@ -212,11 +212,11 @@
           </div>
           <div class="highlight-card">
             <h3>Structural Agent Safety</h3>
-            <p>Never trusting an LLM to "behave"—enforcing taint tracking, schema coercion, sandboxing, and human approvals in code.</p>
+            <p>Never trusting an LLM to "behave"—enforcing turn-level taint tracking (including screenshots), schema coercion, sandboxing, and human approvals in code.</p>
           </div>
           <div class="highlight-card">
-            <h3>Tested, Shippable Systems</h3>
-            <p>Clean service/repository boundaries, 1,000+ automated unit/E2E tests, strict linting, and reproducible Docker/CLI packaging.</p>
+            <h3>Measured &amp; Tested Systems</h3>
+            <p>Repeatable eval harnesses, 1,100+ automated unit/E2E tests, strict linting, and reproducible Ubuntu/Windows CI.</p>
           </div>
         </div>
       </div>
@@ -235,8 +235,8 @@
             <h3>AI &amp; Machine Learning</h3>
             <div class="tech-row">
               <span>Python</span><span>PyTorch</span><span>NumPy</span><span>ONNX Runtime</span>
-              <span>Ollama</span><span>faster-whisper</span><span>Federated Learning</span>
-              <span>IRT / Rasch</span><span>Time-Series Backtesting</span><span>Tool-Calling Agents</span>
+              <span>Ollama</span><span>faster-whisper</span><span>Hybrid RAG (RRF)</span><span>Agent Evals</span>
+              <span>Federated Learning</span><span>IRT / Rasch</span><span>Time-Series Backtesting</span>
             </div>
           </div>
           <div class="stack-card">
