@@ -144,11 +144,11 @@
             </div>
             <h3>TinselFL-Edu</h3>
             <p class="project-summary">
-              A multi-tenant adaptive learning platform combining formal $(\varepsilon, \delta)$-differentially
+              A multi-tenant adaptive learning platform combining formal (&epsilon;, &delta;)-differentially
               private cross-silo Federated Learning with offline-capable "School-in-a-Box" edge sync.
             </p>
             <ul class="project-points">
-              <li><strong>Formal $(\varepsilon, \delta)$-DP &amp; Downstream Impact (<code>tinsel_fl</code>):</strong> Second-order federated Rasch/IRT calibration with exact zCDP multi-round composition (record &amp; learner-level DP) and local fallback—cutting adaptive question-picking error by <strong>14–15% across all 8 schools</strong> without moving raw learner data.</li>
+              <li><strong>Formal (&epsilon;, &delta;)-DP &amp; Downstream Impact (<code>tinsel_fl</code>):</strong> Second-order federated Rasch/IRT calibration with exact zCDP multi-round composition (record &amp; learner-level DP) and local fallback—cutting adaptive question-picking error by <strong>14–15% across all 8 schools</strong> without moving raw learner data.</li>
               <li><strong>"School-in-a-Box" Edge FL Sync:</strong> Read-only SQLite school worker + hardened FastAPI coordinator (<code>extra="forbid"</code>, <code>allow_inf_nan=False</code>, idempotent 409/rollback) deployed via Docker Compose.</li>
               <li><strong>Hardened Adaptive Platform (<code>tinsel_edu</code>):</strong> Bayesian mastery estimation, prerequisite-DAG recommendations, prompt-aware unit-tolerant NERDC Maths grading, SQLite WAL + <code>BEGIN IMMEDIATE</code> atomicity, Clerk RS256 auth, and React/TS SPA.</li>
             </ul>
@@ -208,7 +208,7 @@
           </div>
           <div class="highlight-card">
             <h3>Formal Privacy by Architecture</h3>
-            <p>Per-institution SQLite isolation, zCDP $(\varepsilon, \delta)$-differentially private federated updates, and zero-knowledge AES-256-GCM relay encryption.</p>
+            <p>Per-institution SQLite isolation, zCDP (&epsilon;, &delta;)-differentially private federated updates, and zero-knowledge AES-256-GCM relay encryption.</p>
           </div>
           <div class="highlight-card">
             <h3>Structural Agent Safety</h3>
