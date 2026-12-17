@@ -58,8 +58,8 @@
         </p>
         <p class="hero-sub">
           I design and ship end-to-end ML software that works reliably under real hardware and
-          privacy constraints—from 4&nbsp;GB VRAM local LLM &amp; voice agents to cross-silo
-          federated learning and hand-coded neural networks.
+          privacy constraints—from 4&nbsp;GB VRAM local LLM &amp; voice agents to zCDP
+          differentially-private federated learning and hand-coded neural networks.
         </p>
 
         <div class="hero-cta">
@@ -82,8 +82,8 @@
             <span class="metric-label">Automated Tests Passing</span>
           </div>
           <div class="metric">
-            <span class="metric-value">2.6 GB VRAM</span>
-            <span class="metric-label">Local Multimodal LLM + Voice</span>
+            <span class="metric-value">-15% Error</span>
+            <span class="metric-label">zCDP Federated Question Picking</span>
           </div>
           <div class="metric">
             <span class="metric-value">6/6 Blocked</span>
@@ -139,22 +139,22 @@
           <!-- TinselFL-Edu -->
           <article class="project-card" data-category="fl">
             <div class="project-top">
-              <span class="badge badge-emerald">Privacy-Preserving ML</span>
-              <span class="mono-tag">807 Pytest · 57 Vitest</span>
+              <span class="badge badge-emerald">Privacy-Preserving &amp; Edge FL</span>
+              <span class="mono-tag">800+ Pytest · 57 Vitest · Docker Compose</span>
             </div>
             <h3>TinselFL-Edu</h3>
             <p class="project-summary">
-              A multi-tenant adaptive learning platform combining cross-silo Federated Learning with
-              school-isolated SQLite databases and prerequisite-aware mastery estimation.
+              A multi-tenant adaptive learning platform combining formal $(\varepsilon, \delta)$-differentially
+              private cross-silo Federated Learning with offline-capable "School-in-a-Box" edge sync.
             </p>
             <ul class="project-points">
-              <li><strong>Cross-Silo Federated Learning (<code>tinsel_fl</code>):</strong> Second-order federated Rasch/IRT question-difficulty calibration exchanging only per-question gradients, curvature, and counts—halving difficulty error for small schools without moving raw student answers.</li>
-              <li><strong>Adaptive Learning Engine (<code>tinsel_edu</code>):</strong> Bayesian-style mastery estimation, prerequisite-DAG recommendations, and adaptive question picking across NERDC JSS1–SS3 math.</li>
-              <li><strong>Full-Stack Production Architecture:</strong> FastAPI + Clerk RS256 JWT auth + React/TypeScript SPA + encrypted backups + CI across Python 3.12 &amp; 3.14.</li>
+              <li><strong>Formal $(\varepsilon, \delta)$-DP &amp; Downstream Impact (<code>tinsel_fl</code>):</strong> Second-order federated Rasch/IRT calibration with exact zCDP multi-round composition (record &amp; learner-level DP) and local fallback—cutting adaptive question-picking error by <strong>14–15% across all 8 schools</strong> without moving raw learner data.</li>
+              <li><strong>"School-in-a-Box" Edge FL Sync:</strong> Read-only SQLite school worker + hardened FastAPI coordinator (<code>extra="forbid"</code>, <code>allow_inf_nan=False</code>, idempotent 409/rollback) deployed via Docker Compose.</li>
+              <li><strong>Hardened Adaptive Platform (<code>tinsel_edu</code>):</strong> Bayesian mastery estimation, prerequisite-DAG recommendations, prompt-aware unit-tolerant NERDC Maths grading, SQLite WAL + <code>BEGIN IMMEDIATE</code> atomicity, Clerk RS256 auth, and React/TS SPA.</li>
             </ul>
             <div class="tech-row">
-              <span>Python</span><span>Federated Learning</span><span>IRT / Rasch</span><span>FastAPI</span>
-              <span>React</span><span>TypeScript</span><span>SQLite</span><span>Docker</span>
+              <span>Python</span><span>Federated Learning</span><span>Differential Privacy (zCDP)</span><span>IRT / Rasch</span>
+              <span>FastAPI</span><span>React</span><span>TypeScript</span><span>SQLite WAL</span><span>Docker Compose</span>
             </div>
             <div class="project-links">
               <a class="link-btn" href="https://github.com/ayomideibigbemi00-tech/TinselFL" target="_blank" rel="noopener noreferrer">
@@ -207,8 +207,8 @@
             <p>Benchmarking and co-scheduling local multimodal LLMs, Whisper STT, and ONNX models cleanly inside 4&nbsp;GB VRAM without cloud lock-in.</p>
           </div>
           <div class="highlight-card">
-            <h3>Privacy by Architecture</h3>
-            <p>Per-institution database isolation, cross-silo federated updates, and zero-knowledge AES-256-GCM relay encryption.</p>
+            <h3>Formal Privacy by Architecture</h3>
+            <p>Per-institution SQLite isolation, zCDP $(\varepsilon, \delta)$-differentially private federated updates, and zero-knowledge AES-256-GCM relay encryption.</p>
           </div>
           <div class="highlight-card">
             <h3>Structural Agent Safety</h3>
@@ -216,7 +216,7 @@
           </div>
           <div class="highlight-card">
             <h3>Measured &amp; Tested Systems</h3>
-            <p>Repeatable eval harnesses, 1,100+ automated unit/E2E tests, strict linting, and reproducible Ubuntu/Windows CI.</p>
+            <p>Repeatable eval harnesses, 1,100+ automated unit/E2E tests, atomic DB concurrency, and reproducible Ubuntu/Windows CI.</p>
           </div>
         </div>
       </div>
@@ -236,14 +236,14 @@
             <div class="tech-row">
               <span>Python</span><span>PyTorch</span><span>NumPy</span><span>ONNX Runtime</span>
               <span>Ollama</span><span>faster-whisper</span><span>Hybrid RAG (RRF)</span><span>Agent Evals</span>
-              <span>Federated Learning</span><span>IRT / Rasch</span><span>Time-Series Backtesting</span>
+              <span>Federated Learning</span><span>Differential Privacy</span><span>IRT / Rasch</span><span>Time-Series</span>
             </div>
           </div>
           <div class="stack-card">
             <h3>Backend &amp; Distributed Systems</h3>
             <div class="tech-row">
               <span>FastAPI</span><span>SQLite (WAL / FTS5)</span><span>WebSockets</span>
-              <span>Cloudflare Workers</span><span>Docker</span><span>Tailscale</span>
+              <span>Cloudflare Workers</span><span>Docker Compose</span><span>Tailscale</span>
               <span>JWT / OAuth PKCE</span><span>AES-256-GCM</span><span>Windows Automation</span>
             </div>
           </div>
