@@ -59,7 +59,7 @@
         <p class="hero-sub">
           I design and ship end-to-end ML software that works reliably under real hardware and
           privacy constraints—from 4&nbsp;GB VRAM local LLM &amp; voice agents to zCDP
-          differentially-private federated learning and hand-coded neural networks.
+          differentially-private federated learning and quantized ONNX edge models.
         </p>
 
         <div class="hero-cta">
@@ -82,8 +82,8 @@
             <span class="metric-label">Automated Tests Passing</span>
           </div>
           <div class="metric">
-            <span class="metric-value">-15% Error</span>
-            <span class="metric-label">zCDP Federated Question Picking</span>
+            <span class="metric-value">63 KB · 0.15 ms</span>
+            <span class="metric-label">INT8 ONNX Edge-DKT Inference</span>
           </div>
           <div class="metric">
             <span class="metric-value">6/6 Blocked</span>
@@ -140,25 +140,28 @@
           <article class="project-card" data-category="fl">
             <div class="project-top">
               <span class="badge badge-emerald">Privacy-Preserving &amp; Edge FL</span>
-              <span class="mono-tag">800+ Pytest · 57 Vitest · Docker Compose</span>
+              <span class="mono-tag">800+ Pytest · 57 Vitest · INT8 ONNX</span>
             </div>
             <h3>TinselFL-Edu</h3>
             <p class="project-summary">
               A multi-tenant adaptive learning platform combining formal (&epsilon;, &delta;)-differentially
-              private cross-silo Federated Learning with offline-capable "School-in-a-Box" edge sync.
+              private cross-silo Federated Learning, offline "School-in-a-Box" edge sync, and a quantized ONNX knowledge-tracing model.
             </p>
             <ul class="project-points">
-              <li><strong>Formal (&epsilon;, &delta;)-DP &amp; Downstream Impact (<code>tinsel_fl</code>):</strong> Second-order federated Rasch/IRT calibration with exact zCDP multi-round composition (record &amp; learner-level DP) and local fallback—cutting adaptive question-picking error by <strong>14–15% across all 8 schools</strong> without moving raw learner data.</li>
-              <li><strong>"School-in-a-Box" Edge FL Sync:</strong> Read-only SQLite school worker + hardened FastAPI coordinator (<code>extra="forbid"</code>, <code>allow_inf_nan=False</code>, idempotent 409/rollback) deployed via Docker Compose.</li>
-              <li><strong>Hardened Adaptive Platform (<code>tinsel_edu</code>):</strong> Bayesian mastery estimation, prerequisite-DAG recommendations, prompt-aware unit-tolerant NERDC Maths grading, SQLite WAL + <code>BEGIN IMMEDIATE</code> atomicity, Clerk RS256 auth, and React/TS SPA.</li>
+              <li><strong>zCDP Federated Learning &amp; Edge Sync (<code>tinsel_fl</code>):</strong> Second-order federated Rasch/IRT calibration with exact zCDP composition + Docker Compose School-in-a-Box worker/coordinator—cutting adaptive question-picking error by <strong>14–15% across all 8 schools</strong> with zero raw learner data shared.</li>
+              <li><strong>On-Device Edge-DKT (PyTorch &rarr; INT8 ONNX):</strong> Compact 1-layer Causal Self-Attention knowledge-tracing model (42k params) achieving <strong>2.74&times; INT8 compression (63.4&nbsp;KB)</strong>, <strong>0.149&nbsp;ms p50 CPU latency</strong> (4.54&times; faster than PyTorch), and lossless <strong>0.7776 ROC-AUC</strong> with zero PyTorch at runtime.</li>
+              <li><strong>Hardened Adaptive Platform (<code>tinsel_edu</code>):</strong> Bayesian mastery estimation, prerequisite-DAG recommendations, unit-tolerant NERDC Maths grading, SQLite WAL + <code>BEGIN IMMEDIATE</code> atomicity, Clerk RS256 auth, and React/TS SPA.</li>
             </ul>
             <div class="tech-row">
-              <span>Python</span><span>Federated Learning</span><span>Differential Privacy (zCDP)</span><span>IRT / Rasch</span>
+              <span>Python</span><span>Federated Learning</span><span>Differential Privacy (zCDP)</span><span>PyTorch &rarr; ONNX INT8</span>
               <span>FastAPI</span><span>React</span><span>TypeScript</span><span>SQLite WAL</span><span>Docker Compose</span>
             </div>
             <div class="project-links">
               <a class="link-btn" href="https://github.com/ayomideibigbemi00-tech/TinselFL" target="_blank" rel="noopener noreferrer">
                 View Repository ↗
+              </a>
+              <a class="link-btn" href="https://github.com/ayomideibigbemi00-tech/TinselFL/blob/main/docs/benchmarks.md" target="_blank" rel="noopener noreferrer">
+                Benchmarks ↗
               </a>
             </div>
           </article>
@@ -204,7 +207,7 @@
         <div class="highlights-grid">
           <div class="highlight-card">
             <h3>Hardware-Constrained Edge AI</h3>
-            <p>Benchmarking and co-scheduling local multimodal LLMs, Whisper STT, and ONNX models cleanly inside 4&nbsp;GB VRAM without cloud lock-in.</p>
+            <p>Benchmarking and co-scheduling local multimodal LLMs, Whisper STT, and quantized INT8 ONNX models cleanly inside 4&nbsp;GB VRAM without cloud lock-in.</p>
           </div>
           <div class="highlight-card">
             <h3>Formal Privacy by Architecture</h3>
@@ -234,7 +237,7 @@
           <div class="stack-card">
             <h3>AI &amp; Machine Learning</h3>
             <div class="tech-row">
-              <span>Python</span><span>PyTorch</span><span>NumPy</span><span>ONNX Runtime</span>
+              <span>Python</span><span>PyTorch</span><span>NumPy</span><span>ONNX Runtime (INT8)</span>
               <span>Ollama</span><span>faster-whisper</span><span>Hybrid RAG (RRF)</span><span>Agent Evals</span>
               <span>Federated Learning</span><span>Differential Privacy</span><span>IRT / Rasch</span><span>Time-Series</span>
             </div>
