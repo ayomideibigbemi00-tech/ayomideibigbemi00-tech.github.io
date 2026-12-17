@@ -104,7 +104,7 @@
             <button class="filter-btn active" data-filter="all" type="button" role="tab" aria-selected="true">All</button>
             <button class="filter-btn" data-filter="edge" type="button" role="tab" aria-selected="false">Edge AI &amp; Agents</button>
             <button class="filter-btn" data-filter="fl" type="button" role="tab" aria-selected="false">Federated Learning</button>
-            <button class="filter-btn" data-filter="ml" type="button" role="tab" aria-selected="false">ML From Scratch</button>
+            <button class="filter-btn" data-filter="ml" type="button" role="tab" aria-selected="false">ML &amp; Time-Series</button>
           </div>
         </div>
 
@@ -169,22 +169,22 @@
           <!-- RunGuard AI -->
           <article class="project-card" data-category="ml">
             <div class="project-top">
-              <span class="badge badge-violet">ML From Scratch</span>
-              <span class="mono-tag">37 tests passing</span>
+              <span class="badge badge-violet">Edge AIOps &amp; Time-Series ML</span>
+              <span class="mono-tag">51 tests passing · 0 ruff errors</span>
             </div>
             <h3>RunGuard AI</h3>
             <p class="project-summary">
-              A full-stack time-series forecasting and backtesting web application built around a
-              neural network implemented completely from scratch in pure NumPy.
+              A local-first time-series forecasting and anomaly detection engine built on a pluggable
+              <code>DataSource</code> architecture—powering Edge GPU/system AIOps and a 4-model CSV forecasting workbench.
             </p>
             <ul class="project-points">
-              <li><strong>Pure-NumPy Neural Network:</strong> 2-hidden-layer ReLU MLP with He initialization, manual forward/backpropagation, global gradient-norm clipping, L2 weight decay, mini-batch Adam, and early stopping.</li>
-              <li><strong>Leakage-Free Time-Series Evaluation:</strong> Chronological train/val/test splits with horizon-sized purge gaps, train-only scalers, and validation-only model-vs-baseline selection.</li>
-              <li><strong>Resilient Backend:</strong> Safe <code>.npz</code> model caching, persistent 429 retry queue, SQLite outcome resolution, and signed HTTP-only sessions.</li>
+              <li><strong>Pure-NumPy ML &amp; Leakage-Free Engine:</strong> Hand-coded 2-layer ReLU MLP (He init, manual backprop, mini-batch Adam, L2, gradient clipping, early stopping) with horizon-purged chronological splits, validation-only selection, gap handling, and safe <code>.npz</code> caching.</li>
+              <li><strong>RunGuard Ops (Edge AIOps):</strong> Local <code>psutil</code> + <code>nvidia-smi</code> collector forecasting CPU, RAM, GPU VRAM/temp, and disk I/O 1h–24h ahead with validation-residual 95% confidence bands and a <code>/api/ops/summary</code> tool API for Tinsel Connect.</li>
+              <li><strong>4-Model CSV Forecasting Workbench (<code>/workbench</code>):</strong> Upload any business CSV to benchmark Naive, Seasonal Naive, NumPy MLP, and LightGBM (with pure-NumPy Ridge fallback) with interactive Chart.js plots and downloadable forecast CSVs.</li>
             </ul>
             <div class="tech-row">
-              <span>Python</span><span>NumPy</span><span>Backprop &amp; Adam</span><span>Time-Series</span>
-              <span>FastAPI</span><span>SQLite</span><span>Docker</span>
+              <span>Python</span><span>NumPy</span><span>LightGBM</span><span>Time-Series</span>
+              <span>Edge AIOps</span><span>FastAPI</span><span>SQLite</span><span>Docker</span>
             </div>
             <div class="project-links">
               <a class="link-btn" href="https://github.com/ayomideibigbemi00-tech/runguard-ai" target="_blank" rel="noopener noreferrer">
@@ -237,9 +237,9 @@
           <div class="stack-card">
             <h3>AI &amp; Machine Learning</h3>
             <div class="tech-row">
-              <span>Python</span><span>PyTorch</span><span>NumPy</span><span>ONNX Runtime (INT8)</span>
+              <span>Python</span><span>PyTorch</span><span>NumPy</span><span>LightGBM</span><span>ONNX Runtime (INT8)</span>
               <span>Ollama</span><span>faster-whisper</span><span>Hybrid RAG (RRF)</span><span>Agent Evals</span>
-              <span>Federated Learning</span><span>Differential Privacy</span><span>IRT / Rasch</span><span>Time-Series</span>
+              <span>Federated Learning</span><span>Differential Privacy</span><span>Time-Series</span>
             </div>
           </div>
           <div class="stack-card">
